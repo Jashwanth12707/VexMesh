@@ -1,0 +1,15 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "VEXMesh local intake demonstration",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-libssl3",
+      "name": "libssl3",
+      "versionInfo": "3.0.2-0ubuntu1.7",
+      "externalRefs": [
+        { "referenceCategory": "PACKAGE-MANAGER", "referenceType": "purl", "referenceLocator": "pkg:deb/ubuntu/libssl3@3.0.2-0ubuntu1.7?arch=amd64&distro=ubuntu-22.04" }
+      ]
+    }
+  ]
+}

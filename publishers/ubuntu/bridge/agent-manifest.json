@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "ubuntu_security_publisher"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

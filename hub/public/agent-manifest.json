@@ -1,0 +1,78 @@
+{
+  "brand": "VEXMesh Hub Assistant",
+  "networks": [
+    {
+      "name": "vexmesh_hub",
+      "front_man": "vexmesh_hub_assistant",
+      "hocon": "./vexmesh_hub.network.json",
+      "description": "Discover independent security evidence publishers through Agentic Web and request structured advisory evidence with visitor consent.",
+      "tags": [
+        "agentified-website",
+        "vexmesh-hub"
+      ],
+      "sample_queries": [
+        "Summarize the currently loaded SBOM and Grype findings metadata.",
+        "Request Ubuntu evidence for CVE-2023-0286 in libssl3 version 3.0.2-0ubuntu1.7 on jammy.",
+        "Request Ubuntu evidence for CVE-2023-38545 in curl version 7.81.0-1ubuntu1.13 on 22.04.",
+        "Which evidence publishers are configured in this Hub?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8091"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the allowlisted Ubuntu Security Publisher in allowed_peers, after the visitor explicitly consents."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "vexmesh_hub",
+    "front_man": "vexmesh_hub_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0ea5e9"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "vexmesh_hub",
+        "front_man": "vexmesh_hub_assistant",
+        "aliases": [
+          "vexmesh_hub",
+          "vexmesh_hub_assistant"
+        ],
+        "url": "vexmesh_hub"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_hub_state"
+    ]
+  }
+}

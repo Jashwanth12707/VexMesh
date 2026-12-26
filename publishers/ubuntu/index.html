@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ubuntu Security Publisher — VEXMesh Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <div class="brand">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h1>Ubuntu Security Publisher</h1>
+            <p class="subtitle">
+              Independent read-only Agentic Web evidence publisher for VEXMesh (Milestone 2 prototype)
+            </p>
+          </div>
+        </div>
+        <span class="badge">Local Fixture Data · Not Live Ubuntu</span>
+      </header>
+
+      <div class="banner" role="note">
+        <strong>Prototype Fixture Disclaimer:</strong> Records below are local fixtures derived from
+        published Ubuntu Security Notices (USN-5844-1 and USN-6429-1). They are
+        <strong>not</strong> live official Canonical/Ubuntu feed responses and are
+        <strong>not</strong> cryptographically verified.
+      </div>
+
+      <section class="card">
+        <h2>Agentic Web Publisher Identity</h2>
+        <ul class="meta-list">
+          <li>
+            <span class="meta-label">Network URL</span>
+            <span class="mono" id="network-url">—</span>
+          </li>
+          <li>
+            <span class="meta-label">Action Bridge</span>
+            <span class="mono">./bridge/action-bridge.html</span>
+          </li>
+          <li>
+            <span class="meta-label">Allowlisted Hub Origins</span>
+            <span class="mono">127.0.0.1:5173, 127.0.0.1:4173</span>
+          </li>
+          <li>
+            <span class="meta-label">Exposed Bridge Actions</span>
+            <span class="mono">get_ubuntu_publisher_info, lookup_ubuntu_evidence</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Available Advisory Fixtures (Read-Only)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>CVE</th>
+              <th>Advisory</th>
+              <th>Packages</th>
+              <th>Ubuntu Release</th>
+              <th>Fixed Version</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="fixture-rows">
+            <tr><td colspan="6">Loading fixture catalog…</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>Publisher Assistant (Local Test Surface)</h2>
+        <p class="status-line" id="assistant-status">Initializing Agentic Web runtime…</p>
+        <div id="agent-app"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./site.js"></script>
+  </body>
+</html>

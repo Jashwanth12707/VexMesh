@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "networks": {
+    "ubuntu_security_publisher": {}
+  }
+}

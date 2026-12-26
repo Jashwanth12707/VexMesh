@@ -1,0 +1,57 @@
+:root {
+  /* Core surfaces — calm analytical dark slate */
+  --bg-canvas: #0a0f16;
+  --bg-surface: #101722;
+  --bg-surface-elevated: #151e2c;
+  --bg-surface-hover: #1a2536;
+  --bg-inset: #0c121b;
+
+  /* Borders */
+  --border-subtle: #1e293b;
+  --border-default: #263449;
+  --border-strong: #344763;
+
+  /* Typography */
+  --text-primary: #f1f5f9;
+  --text-secondary: #9fb0c7;
+  --text-muted: #6f829c;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Brand & semantic accents */
+  --accent-primary: #38bdf8;
+  --accent-primary-strong: #0ea5e9;
+  --accent-primary-soft: rgba(56, 189, 248, 0.12);
+  --accent-primary-border: rgba(56, 189, 248, 0.32);
+
+  --status-neutral-bg: rgba(148, 163, 184, 0.12);
+  --status-neutral-text: #cbd5e1;
+  --status-neutral-border: rgba(148, 163, 184, 0.24);
+
+  --status-pending-bg: rgba(245, 158, 11, 0.12);
+  --status-pending-text: #fbbf24;
+  --status-pending-border: rgba(245, 158, 11, 0.3);
+
+  --status-valid-bg: rgba(16, 185, 129, 0.12);
+  --status-valid-text: #34d399;
+  --status-valid-border: rgba(16, 185, 129, 0.3);
+
+  --status-danger-bg: rgba(244, 63, 94, 0.12);
+  --status-danger-text: #fb7185;
+  --status-danger-border: rgba(244, 63, 94, 0.32);
+
+  --status-info-bg: rgba(99, 102, 241, 0.14);
+  --status-info-text: #a5b4fc;
+  --status-info-border: rgba(99, 102, 241, 0.32);
+
+  /* Radii & elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 8px 24px rgba(2, 6, 14, 0.28);
+
+  /* Layout */
+  --container-max: 1320px;
+}

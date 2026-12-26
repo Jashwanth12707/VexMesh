@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "ubuntu_security_publisher",
+      "front_man": "ubuntu_evidence_assistant",
+      "aliases": [
+        "ubuntu_security_publisher",
+        "ubuntu_evidence_assistant"
+      ],
+      "url": "ubuntu_security_publisher"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

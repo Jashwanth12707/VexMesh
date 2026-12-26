@@ -1,0 +1,11 @@
+{
+  "descriptor": { "name": "grype", "version": "local-demonstration-fixture" },
+  "source": { "type": "directory", "target": "VEXMesh synthetic local intake sample" },
+  "distro": { "name": "ubuntu", "version": "22.04", "idLike": ["debian"] },
+  "matches": [
+    {
+      "vulnerability": { "id": "CVE-2023-0286", "severity": "High", "fix": { "state": "fixed", "versions": ["3.0.2-0ubuntu1.8"] } },
+      "artifact": { "name": "libssl3", "version": "3.0.2-0ubuntu1.7", "type": "deb" }
+    }
+  ]
+}

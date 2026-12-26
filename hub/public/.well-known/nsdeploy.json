@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "vexmesh_hub",
+      "front_man": "vexmesh_hub_assistant",
+      "aliases": [
+        "vexmesh_hub",
+        "vexmesh_hub_assistant"
+      ],
+      "url": "vexmesh_hub"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
