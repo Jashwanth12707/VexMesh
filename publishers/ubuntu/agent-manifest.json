@@ -1,0 +1,77 @@
+{
+  "brand": "Ubuntu Security Publisher (Prototype)",
+  "networks": [
+    {
+      "name": "ubuntu_security_publisher",
+      "front_man": "ubuntu_evidence_assistant",
+      "hocon": "./ubuntu_security_publisher.network.json",
+      "description": "Look up local Ubuntu security advisory fixture evidence (USN-5844-1, USN-6429-1) with explicit provenance metadata.",
+      "tags": [
+        "agentified-website",
+        "security-evidence",
+        "prototype-fixture"
+      ],
+      "sample_queries": [
+        "Look up Ubuntu evidence for CVE-2023-0286 in libssl3 version 3.0.2-0ubuntu1.7 on jammy.",
+        "Look up Ubuntu evidence for CVE-2023-38545 in curl version 7.81.0-1ubuntu1.13 on 22.04.",
+        "Which local Ubuntu security advisory fixtures are available on this publisher?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Read-only evidence publisher. Makes no outbound partner calls."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "ubuntu_security_publisher",
+    "front_man": "ubuntu_evidence_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#e95420"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "ubuntu_security_publisher",
+        "front_man": "ubuntu_evidence_assistant",
+        "aliases": [
+          "ubuntu_security_publisher",
+          "ubuntu_evidence_assistant"
+        ],
+        "url": "ubuntu_security_publisher"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_ubuntu_publisher_info",
+      "lookup_ubuntu_evidence"
+    ]
+  }
+}

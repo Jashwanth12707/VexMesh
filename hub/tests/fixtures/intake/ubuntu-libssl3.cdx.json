@@ -1,0 +1,14 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": { "component": { "type": "application", "name": "VEXMesh local intake demonstration" } },
+  "components": [
+    {
+      "type": "library",
+      "name": "libssl3",
+      "version": "3.0.2-0ubuntu1.7",
+      "purl": "pkg:deb/ubuntu/libssl3@3.0.2-0ubuntu1.7?arch=amd64&distro=ubuntu-22.04"
+    }
+  ]
+}
